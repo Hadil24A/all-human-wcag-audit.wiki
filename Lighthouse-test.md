@@ -1,5 +1,5 @@
 
-# Lighthoue test voor asos.nl
+# Lighthouse test voor asos.nl
 
 ![698kUNa](https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/99db98d5-827d-48f7-9d4c-5d73e41a2d4d)
 
@@ -17,8 +17,15 @@ Dit kan gefixt worden door de button een naam te geven.
 
 ## Elements with visible text labels do not have matching accessible names.
 
-De accessible name en de 
+De accessible name en de zichtbare text label zijn niet hetzlefde. Dat kan verwarrend zijn voor een screenreader. 
 
-## List items <li> are not contained within <ul>, <ol> or <menu> parent elements.
 
-## <video> elements contain a <track> element with [kind="captions"]
+## List items li are not contained within ul, ol or menu parent elements.
+
+De list items zitten niet in een unordered list, ordered list of menu. Dat is nodig voor een screenreader.
+
+De list items moeten dus in een parent element.
+
+
+
+
