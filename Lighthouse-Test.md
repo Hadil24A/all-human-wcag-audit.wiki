@@ -8,9 +8,8 @@
 De aria rollen horen niet bij de attributen. Het heeft dan geen effect of het kan de toegankelijkheid van een gedeelte uitschakelen.
 
 ### Zo kan je het in de code oplossen: 
-`aria-complete-list =`
-`aria-expanded = `
-`aria-haspopup = `
+`aria-label= zoekbalk`
+
 
 
 ## Buttons do not have an accessible name.
