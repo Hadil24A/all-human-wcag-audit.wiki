@@ -1,0 +1,24 @@
+
+# Lighthoue test voor asos.nl
+
+![698kUNa](https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/99db98d5-827d-48f7-9d4c-5d73e41a2d4d)
+
+## [aria-*] attributes do not match their roles.
+
+De aria rollen horen niet bij de attributen. Het heeft dan geen effect of het kan de toegankelijkheid van een gedeelte uitschakelen.
+
+
+## Buttons do not have an accessible name.
+
+Een screenreader leest dan "button" en niet wat de button doet. De screenreader werkt dan niet voor de button.
+
+Dit kan gefixt worden door de button een naam te geven.
+
+
+## Elements with visible text labels do not have matching accessible names.
+
+De accessible name en de 
+
+## List items <li> are not contained within <ul>, <ol> or <menu> parent elements.
+
+## <video> elements contain a <track> element with [kind="captions"]
