@@ -7,6 +7,11 @@
 
 De aria rollen horen niet bij de attributen. Het heeft dan geen effect of het kan de toegankelijkheid van een gedeelte uitschakelen.
 
+### Zo kan je het in de code oplossen: 
+`aria-complete-list =`
+`aria-expanded = `
+`aria-haspopup = `
+
 
 ## Buttons do not have an accessible name.
 
@@ -14,17 +19,29 @@ Een screenreader leest dan "button" en niet wat de button doet. De screenreader 
 
 Dit kan gefixt worden door de button een naam te geven.
 
+### Zo kan je het in de code oplossen: 
+`<button id="text">Naam</button>`
+
 
 ## Elements with visible text labels do not have matching accessible names.
 
-De accessible name en de zichtbare text label zijn niet hetzlefde. Dat kan verwarrend zijn voor een screenreader. 
+De accessible name en de zichtbare text label zijn niet hetzlefde. Dat kan verwarrend zijn voor een screenreader.
 
+### Zo kan je het in de code oplossen: 
 
-## List items li are not contained within ul, ol or menu parent elements.
+`<div aria-label="Next Page">next page</div`
+
+## List items `li` are not contained within `ul`, `ol` or `menu` parent elements.
 
 De list items zitten niet in een unordered list, ordered list of menu. Dat is nodig voor een screenreader.
 
 De list items moeten dus in een parent element.
+
+### Zo kan je het in de code oplossen: 
+`<ul>`
+  `<li> text </li>`
+`</ul> `
+
 
 
 
