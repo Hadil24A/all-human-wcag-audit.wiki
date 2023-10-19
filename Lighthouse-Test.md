@@ -26,7 +26,7 @@ Dit kan gefixt worden door de button een naam te geven.
 
 De accessible name en de zichtbare text label zijn niet hetzlefde. Dat kan verwarrend zijn voor een screen reader.
 
-**Zo kan je het in de code oplossen: **
+**Zo kan je het in de code oplossen:**
 
 `<div aria-label="Next Page">next page</div`
 
