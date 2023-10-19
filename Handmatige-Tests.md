@@ -1,27 +1,39 @@
-# Dit zijn de handmatige tests die in Lighthouse worden genoemd
+# Handmatige tests 
+## Een aantal handmatige tests worden in lighthouse genoemd. 
 
 ![image](https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/b672c580-a3a9-4117-ab00-eba801995ebb)
 
+## Keyboard test
+
+Hier test ik de toegankelijkheid met het toetsenbord. Ik gebruik de tab, spatie en pijltjes toetsen. Alles werkt goed. Bij de navigatie moet je naast de tabtoets ook de spatietoets gebruiken om de list uit te vouwen. Als de tabtoets alleen gebruikt wordt, worden alleen de buttons genoemd en dus niet de list items.
+
 ![CQrNLj2](https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/38de57c4-2339-4e45-91b7-df9aab193c61)
 
-## Interactive controls are keyboard focusable.
-Hier test ik de toegankelijkheid met het toetsenbord. Ik gebruik de tab, spatie en pijltjes toetsen.
+## Screen reader test
 
-### Interactive elements indicate their purpose and state.
-Interactieve elementen, zoals links en buttons, moeten duidelijk aangeven wat ze zijn/ doen.
+Ook bij de screen reader test ging alles goed. Alles werd op volgorde voorgelezen.
 
-### The page has a logical tab order.
-Als je op de tab-toets klikt, gaat het op volgorde door de pagina heen.
+https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/750bbc4d-7b6e-4666-a0b3-ecb290152221
 
-### Visual order on the page follows DOM order.
-DOM oftewel Document Object Model beschrijft de structuur van een document. De elementen moeten op een logische volgorde zijn geordend. 
+## Interactieve elements test
 
-### User focus is not accidentally trapped in a region.
+Interactieve elementen en butten moeten onderscheidbaar zijn van niet-interactieve elementen. Dat is in de navigatie goed te zien doordat de achtergrond van de button veranderd en het contrast groot wordt.
 
-### HTML5 landmark elements are used to improve navigation.
+Active state:
 
-### Offscreen content is hidden from assistive technology.
- 
-### Custom controls have associated labels.
+![wGdBDU5](https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/c6f173ae-426d-49d8-a02b-eaad7ae4ff5f)
 
-### Custom controls have ARIA roles.
+Hover en focus state:
+
+![Ffx2bBE](https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/983aa36b-7437-4b01-a1c2-fc6ea6227c27)
+
+![RYveCj5](https://github.com/Hadil24A/all-human-wcag-audit/assets/144008714/d8480914-df9b-405f-a14e-4036d9d3a84a)
+
+Alleen de screen reader en de hover laat zien dat dit een klikbaar button is. Dat is niet genoeg.
+
+
+## Headings and landmarks test
+
+De pagina heeft een correcte heading structuur. Het begint met een h1 dan een h2 enzovoorts. De screen reader leest het dus ook goed voor. De hiërarchie klopt en er is een goede semantische structuur.
+
+
